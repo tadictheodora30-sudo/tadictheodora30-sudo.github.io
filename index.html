@@ -1,55 +1,200 @@
 <!DOCTYPE html>
+<html lang="en">
 
+<head>
 
+  <style>
 
-<header><nav style="display: flex; justify-content: space-between; align-items: center; padding: 15px 30px; background-color: #transparent; font-family: 'Host Grotesk', sans-serif;">
+  @font-face {
+    font-family: 'Column';
+    src: url('Column.ttf');
+  }
+font-face {
+    font-family: 'Column';
+    src: url('Column.ttf');
+}
+    
+@font-face {
+    font-family: 'findit';
+    src: url('FoundersGrotesk-Regular.otf');
+}
+     @font-face {
+    font-family: 'Paceon';
+    src: url('Paceon.ttf');
+  }
+
+         @font-face {
+    font-family: 'Might';
+    src: url('Might.ttf');
+  }
+    
+
+  .nav-dropdown {
+    position: relative;
+    display: inline-block;
+  }
+
+  .nav-dropdown summary {
+    list-style: none;
+    cursor: pointer;
+    color: white;
+    font-size: 18px;
+    user-select: none;
+  }
 
   
-  
- <a href="Moje html.html">
-    <img src="dal.png" alt="Home" style="height: 100px; display: block; margin-left: 0; ">
- </a>  
+  .nav-dropdown summary::-webkit-details-marker {
+    display: none;
+  }
 
-  <div style="display: flex; gap: 100px; margin-left: 100 px;">
-    <a href="Moje html.html" style="color: black; text-decoration: none; font-size: 18px; margin-right: 0;">Articles</a>
-    <a href="Abortion.html" style="color: black; text-decoration: none; font-size: 18px;">Issues archive</a>
-    <a href="Abortion.html" style="color: black; text-decoration: none; font-size: 18px;">About</a>
-  </div>
-</header>
-<section style="
-  background-image: url('dan.png');
-  background-size: cover;
+  .nav-dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 10px;
+    background-color: white;
+    border: 1px solid #ddd;
+    min-width: 170px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    z-index: 100;
+  }
+
+  .nav-dropdown-menu a {
+    display: block;
+    padding: 12px 18px;
+    color: black;
+    text-decoration: none;
+    font-size: 16px;
+    
+  }
+
+  .nav-dropdown-menu a:hover {
+    background-color: #f4f4f4;
+    color: #800000;
+  }   @media (max-width: 900px) {
+    .navbar {
+      flex-wrap: wrap;
+      gap: 35px!important;
+      
+         
+    }
+
+   
+    .hero-title {
+      font-size: 64px !important;
+      border-bottom-width: 4px !important;
+      font-size: 160px !important;
+    }
+
+    
+    .hero {
+      min-height: 450px !important;
+      max-height: 500px  !important;
+      padding: 40px 6% !important;
+      background-position: right center !important;
+    }
+
+ 
+    
+  }
+
+  </style>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62,900;1,62,900&family=Boldonse&family=Schibsted+Grotesk:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet"><link rel="preconnect" href="https://fonts.googleapis.com"> <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital@0;1&display=swap" rel="stylesheet"> <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&display=swap" rel="stylesheet"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+</head> <body style="margin: 0;">
+  <nav class="navbar" style="display: flex; align-items: center; justify-content: space-between; padding: 15px 15% 15px 6%;; background-color: black; font-family: 'Space Grotesk', sans-serif;">
+
+    <a href="Moje html.html">
+      <img src="dal.png" alt="Home" style="height: 100px; display: block;">
+    </a>
+
+    <details class="nav-dropdown">
+      <summary>Articles <span style="font-size: 12px; margin-left: 4px; color: white;">&#9662;</span></summary>
+      <div class="nav-dropdown-menu">
+        <a href="philosophy.html">Philosophy</a>
+        <a href="nature.html">Nature</a>
+        <a href="History.html">History</a>
+      </div>
+    </details>
+
+    <details class="nav-dropdown">
+      <summary>Issues archive <span style="font-size: 12px; margin-left: 4px;">&#9662;</span></summary>
+      <div class="nav-dropdown-menu">
+        <a href="2026.html">2026</a>
+      </div>
+    </details>
+
+    <a href="About.html" style="color: white; text-decoration: none; font-size: 18px;">About</a>
+
+  </nav>
+</>
+<section class= "hero" style="
+  background-image: url('uvod.jpg');
+  background-size: contain; 
+  background-color: black;
   background-repeat: no-repeat;
-  background-position: 80 % center;
+  background-position: 80% center;
   display: flex;
   align-items: center;
   justify-content: flex-start;
   padding: 60px 10%;
-  min-height: 250px;
+  min-height: 450px;
 ">
 
   <div style="text-align: left;">
-    <h1 style="
-      font-family: 'Antonio', sans-serif;
-      font-size: 72px;
-      font-weight: 700;
-      font-stretch: 62%;
-      line-height: 1.05;
+    <h1 class= "hero-title" style= "
+      font-family: 'Might', sans-serif;
+      font-size: 220px;
+      font-weight: normal;
+      font-stretch: normal;
+      line-height: 1;
       color: #800000;
       margin: 0 0 32px 0;
       text-transform: uppercase;
+      border-bottom: 3px solid white; padding-bottom: 0px;
     ">
-      NEW<br>ISSUE:
+      NEW<br>ISSUE
     </h1>
 
     <a href="Abortion.html" style="
-      display: inline-block;
+      display: block; width: fit-content; margin: 0 auto;
       background-color: #800000;
       color: white;
-      font-family: 'Host Grotesk', sans-serif;
+      font-family: 'Schibsted Grotesk', sans-serif;
       font-size: 24px;
+      font-weight:bold;
       text-decoration: none;
-      padding: 18px 65px;
+      padding: 15px 60px;
+
     ">
       View
     </a>
@@ -57,36 +202,61 @@
 
 </section>
 
-<head><link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62,900;1,62,900&family=Boldonse&family=Host+Grotesk:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet"><link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital@0;1&display=swap" rel="stylesheet"></head>  
+<div style="padding: 20px 5%;">
   
+<h1 style= "color: #850304; font-size: 70px; font-family: 'Chivo', sans-serif; text-decoration: none;font-weight: bold;">Recent articles:</h1>
 
+<div  class="article-card" style="display: flex; align-items: stretch; gap: 24px;">
 
-<div style="display: flex; align-items: center; gap: 24px;">
-
-  
   <a href="Abortion.html">
-    <img src="abortion.jpg" alt="Protestors" style="width: 450px; display: block;">
+    <img src="abortion.jpg" alt="Protestors" style="height: 170px; display: block;">
   </a>
-<div style="padding-bottom: 100px;">
-  <h2 style="font-family: 'Host Grotesk', sans-serif; font-size: 36px; margin: 0 0 12px 0; color: #850304;padding-top: 100px;">
+<div style="display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start">
+  <h2 style="font-family: 'Space Grotesk', sans-serif; font-size: 36px; margin: 0 0 12px 0; color: #850304;padding-bottom:0px;">
       Abortion or not?
   </h2>
 
-  <a href="Abortion.html" style="color: #111; font-family: 'Archivo', sans-serif; font-size: 30px; font-weight: regular; text-decoration: none;padding-bottom: 5px;">
+  
+  <a href="Abortion.html" style="color: #111; font-family: 'Archivo', sans-serif; font-size: 12px; font-weight: regular; text-decoration: none; padding-bottom: 0px;">
     The abortion debate can be viewed from multiple
-scientific view points and that
-is why it is a complicated <br> one. It is is difficult <br>to determine which perspective is 
-the morally correct one
+scientific viewpoints <br> and that
+is why it is a complicated one. It is difficult to determine which <br> perspective is 
+the morally correct one because there are so many and <br> it ultimately
+comes down to one´s priorities. <br> We are going to go through some of them today 
+and consider <br> their weaknesses as well strenghts.
   </a>
-</>
+  <a href="Abortion.html" style="
+  display: inline-block;
+  background-color: #800000;
+  color: white;
+  font-family: 'Schibsted Grotesk', sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 5px 5px;
+  margin-top: 4px;  
+">
+  Read Article
+  </a>
 </div>
+</div>
+</div>
+<script>
+  const dropdowns = document.querySelectorAll('.nav-dropdown');
 
-
-  <body>
+  dropdowns.forEach((dropdown) => {
+    dropdown.addEventListener('toggle', () => {
+      if (dropdown.open) {
+        dropdowns.forEach((other) => {
+          if (other !== dropdown) {
+            other.removeAttribute('open');
+          }
+        });
+      }
+    });
+  });
+  
+</script>
+  
+  </body>
+</html>
