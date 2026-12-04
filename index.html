@@ -191,7 +191,7 @@ font-face {
       color: white;
       font-family: 'Schibsted Grotesk', sans-serif;
       font-size: 24px;
-      font-weight:bold;
+      font-weight:regular;
       text-decoration: none;
       padding: 15px 60px;
 
@@ -204,15 +204,28 @@ font-face {
 
 <div style="padding: 20px 5%;">
   
-<h1 style= "color: #850304; font-size: 70px; font-family: 'Chivo', sans-serif; text-decoration: none;font-weight: bold;">Recent articles:</h1>
+<div style="display: flex; align-items: center; gap: 16px; margin: 20px 0 30px 0;">
+  <!-- Short left line -->
+  <span style="width: 30px; height: 1px; background-color: black; display: block;"></span>
 
-<div  class="article-card" style="display: flex; align-items: stretch; gap: 24px;">
+  <!-- Heading text -->
+  <h1 style="color: #850304; font-size: 30px; font-family: 'Space Grotesk', sans-serif; font-weight: normal; letter-spacing: 3px; text-transform: uppercase; margin: 0; line-height: 1; white-space: nowrap;">
+    RECENT ARTICLES
+  </h1>
+
+  <!-- Long right line that fills the rest of the width -->
+  <span style="flex: 1; height: 1px; background-color: black; display: block;"></span>
+</div>
+
+
+<div  class="article-card" style="display: flex; align-items: stretch; gap: 24px;margin-top: 70px;">
 
   <a href="Abortion.html">
-    <img src="abortion.jpg" alt="Protestors" style="height: 170px; display: block;">
+    <img src="abortion.jpg" alt="Protestors" style="height: 170px; display:block;">
   </a>
 <div style="display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start">
-  <h2 style="font-family: 'Space Grotesk', sans-serif; font-size: 36px; margin: 0 0 12px 0; color: #850304;padding-bottom:0px;">
+  <h2 style="font-family: 'Space Grotesk', sans-serif; font-size: 36px; margin: -4px 0 8px 0;line-height: 0.9; color: #800000;padding-bottom:0px;font-weight: normal;
+      font-stretch: normal;">
       Abortion or not?
   </h2>
 
@@ -231,7 +244,7 @@ and consider <br> their weaknesses as well strenghts.
   color: white;
   font-family: 'Schibsted Grotesk', sans-serif;
   font-size: 18px;
-  font-weight: bold;
+  font-weight: regular;
   text-decoration: none;
   padding: 5px 5px;
   margin-top: 4px;  
