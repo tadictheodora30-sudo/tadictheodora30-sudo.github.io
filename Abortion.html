@@ -1,13 +1,207 @@
 <!DOCTYPE html>
+<html lang="en">
 
-<html>
-<head><link rel="preconnect" href="https://fonts.googleapis.com">
+<head>
+
+  <style> 
+    ::selection {
+    background-color: hwb(0 0% 50%); /* highlight box color */
+    color: white;           /* text color while highlighted */
+  }
+
+  @font-face {
+    font-family: 'Column';
+    src: url('Column.ttf'); 
+  }
+    @font-face {
+    font-family: 'Dharma';
+    src: url('dharma.otf');
+  }
+     @font-face {
+    font-family: 'Bebas';
+    src: url('BebasNeue-Regular.ttf'); 
+  }
+
+     @font-face {
+    font-family: 'Paceon';
+    src: url('Paceon.ttf');
+  }
+
+     @font-face {
+    font-family: 'Urban';
+    src: url('Urbanic.otf');
+  }
+
+         @font-face {
+    font-family: 'Might';
+    src: url('Might.ttf');
+  }
+    
+
+  .nav-dropdown {
+    position: relative;
+    display: inline-block;
+  }
+
+  .nav-dropdown summary {
+    list-style: none;
+    cursor: pointer;
+    color: white;
+    font-size: 18px;
+    user-select: none;
+  }
+
+  
+  .nav-dropdown summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .nav-dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 10px;
+    background-color: white ;
+    border: 1px solid #ddd;
+    min-width: 170px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    z-index: 100;
+  }
+
+  .nav-dropdown-menu a {
+    display: block;
+    padding: 12px 18px;
+    color: black;
+    text-decoration: none;
+    font-size: 16px;
+    
+  }
+
+  .nav-dropdown-menu a:hover {
+    background-color: #f4f4f4;
+    color: #800000;
+  }   @media (max-width: 900px) {
+    .navbar {
+      flex-wrap: wrap;
+      gap: 35px!important;
+      
+         
+    }
+
+   
+    .hero-title {
+      font-size: 64px !important;
+      border-bottom-width: 4px !important;
+    }
+
+    
+    .hero {
+      min-height: 450px !important;
+      max-height: 500px  !important;
+      padding: 40px 6% !important;
+      background-position: right center !important;
+    }
+
+ 
+    .article-card {
+      flex-direction: column !important;
+      align-items: flex-start !important;
+    }
+
+    .article-card img {
+      width: 100% !important;
+      height: auto !important;
+    }
+  }
+
+  </style>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,75,100..900;1,75,100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Boldonse&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
-</head> 
-   <a href="Moje html.html" style="color: hwb(354 10% 18%); font-size: 70px; font-family: 'Boldonse', sans-serif; text-decoration: underline; font-weight: bold;margin-bottom: 30px;">CONTEMPT</a>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62,900;1,62,900&family=Boldonse&family=Schibsted+Grotesk:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet"><link rel="preconnect" href="https://fonts.googleapis.com"> <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital@0;1&display=swap" rel="stylesheet"> <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&display=swap" rel="stylesheet"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+</head> <body style="margin: 0;">
+  <nav class="navbar" style="display: flex; align-items: center; justify-content: space-between; padding: 15px 15% 15px 6%;; background-color: black; font-family: 'Space Grotesk', sans-serif;">
 
-<body>
-<h1 style="color: #d0192b; font-size: 70px; font-family: 'Space Grotesk', sans-serif;">Abortion or not?</h1>
-</body>
-</html>
+    <a href="Moje html.html">
+      <img src="dal.png" alt="Home" style="height: 100px; display: block;">
+    </a>
+
+    <details class="nav-dropdown">
+      <summary>Articles <span style="font-size: 12px; margin-left: 4px; color: white;">&#9662;</span></summary>
+      <div class="nav-dropdown-menu">
+        <a href="philosophy.html">Philosophy</a>
+        <a href="nature.html">Nature</a>
+        <a href="History.html">History</a>
+      </div>
+    </details>
+
+    <details class="nav-dropdown">
+      <summary>Issues archive <span style="font-size: 12px; margin-left: 4px;">&#9662;</span></summary>
+      <div class="nav-dropdown-menu">
+        <a href="2026.html">2026</a>
+      </div>
+    </details>
+    
+
+    <a href="About.html" style="color: white; text-decoration: none; font-size: 18px;">About</a>
+
+  </nav>
+   <div style="padding: 20px 5%;">
+  
+<div style="display: flex; align-items: center; gap: 16px; margin: 20px 0 30px 0;">
+
+
+
+  
+  <h1 style="color: #000000; font-size: 30px; font-family: 'Space Grotesk', sans-serif; font-weight: normal; letter-spacing: 3px; text-transform: lowercase; margin: 0; line-height: 1; white-space: nowrap;">
+     | philosophy-moral DILEMMA
+  </h1>
+
+
+</div>
+
+
+<h2 style="font-family: 'Dharma', sans-serif; font-size: 150px; margin: -4px 0 8px 0;line-height: 0.9; color: #800000;padding-bottom:0px; font-weight: 500; font-stretch: 75%;
+     margin-top: 50px; ">
+      Abortion <br> or not?
+  </h2>
+     
+  <p style="font-family: 'Host Grotesk', sans-serif; font-size: 24px; font-weight: bold;color:  #000000; margin-bottom:6px;">Brief introduction</p>
+
+     <p style="font-family: 'Archivo', sans-serif; font-size: 18px; color: #000000; margin-top: 0px; ">This discussion revolves around central topic, that is at its core, still deeply psilosophical. Although a large portion of it revolves mainly around the embryo in the uterus, the debate is ultimately centered around the value of human life and if the value of life is absolute and does not take precedence over anything else, like the comfort of the mother carrying the baby. Needless to say, the lack of any definitive conclusion, has caused a great deal of polarization in society in some places.</p> 
+
+       <p style="font-family: 'Archivo', sans-serif; font-size: 18px; color: #000000; margin-top: 0px; ">With first discourses dating back to ancient times, it is fair to say that the history goes back far further than you would probably expect. Between 200 BC and 200 AD, an Indian law book Manava Dharmasastra, which 
+condemns abortion, was written. It said that everyone involved in such a 
+crime as abortion would become unclean and receive severe punishment. 
+Buddhism forbade abortion as well.  Safe to assume that the abortion 
+debate isn't a product of modern times and culture, but rather a moral and 
+ethical dilemma, that spans over centuries, and makes us question our values.</p> 
